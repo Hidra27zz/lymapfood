@@ -1,0 +1,123 @@
+.footer {
+  background-color: var(--color-bg-secondary);
+  border-top: 1px solid var(--color-border);
+  padding-top: 60px;
+  position: relative;
+}
+
+.footerContent {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+@media (min-width: 768px) {
+  .footerContent {
+    grid-template-columns: 2fr 1fr 1fr;
+  }
+}
+
+.logo {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.description {
+  color: var(--color-text-muted);
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.socials {
+  display: flex;
+  gap: 15px;
+}
+
+.socialIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--color-bg-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  color: var(--color-primary);
+  transition: all 0.2s;
+}
+
+.socialIcon:hover {
+  background-color: var(--color-primary);
+  color: white;
+  transform: translateY(-3px);
+}
+
+.column h4 {
+  font-size: 18px;
+  color: var(--color-text-main);
+  margin-bottom: 20px;
+}
+
+.list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.list li {
+  color: var(--color-text-muted);
+  display: flex;
+  gap: 10px;
+}
+
+.list a {
+  transition: color 0.2s;
+}
+
+.list a:hover {
+  color: var(--color-primary);
+}
+
+.copyright {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid var(--color-border);
+  color: var(--color-text-muted);
+  font-size: 14px;
+}
+
+.floatingContact {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 90;
+}
+
+.zaloBtn, .messengerBtn {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: none;
+  color: white;
+  font-weight: bold;
+  box-shadow: var(--shadow-md);
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.zaloBtn {
+  background-color: #0068FF;
+}
+
+.messengerBtn {
+  background-color: #00B2FF;
+}
+
+.zaloBtn:hover, .messengerBtn:hover {
+  transform: scale(1.1);
+}
